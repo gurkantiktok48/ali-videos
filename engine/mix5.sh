@@ -1,0 +1,2 @@
+n=$1
+ls ${n}_*_*.mp4 | grep -v tmp | sort -t_ -k2,2n -k3,3n | sed 's/^/file /' > ${n}_list && ffmpeg -y -loglevel error -f concat -safe 0 -i ${n}_list -c copy ${n}_vid.mp4 && ffmpeg -y -loglevel error -i ${n}_vid.mp4 -i ${n}_voice.wav -i sfx_${n}.wav -filter_complex "[1:a]volume=1.1[v];[2:a]volume=0.4[s];[v][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest "$OUT/$2" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/$2"
