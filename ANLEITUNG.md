@@ -32,6 +32,18 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
 - Exakt „Drei. Zwei. Eins.“ in jeder Runde, und die Wörter „Das ist Ali“, „Runde“, „Zum Glück“, „Und deswegen fragt“
   müssen vorkommen (die Engine sucht sie).
 
+## Abwechslung (Wunsch des Nutzers)
+- NICHT nur Crash-Videos. Mischen: „Was passiert, wenn …“-Videos, Erklärvideos, aktuelle virale Gags und Trends.
+- Vor jeder Idee kurz recherchieren, was in Deutschland auf TikTok gerade angesagt ist (WebSearch: aktuelle TikTok-Trends,
+  virale Memes, News-Themen). Beispiel vom Nutzer: „Bankraub mit RS6“-Videos sind gerade beliebt. Solche Trends als
+  harmlose Parodie umsetzen (z. B. Ali und Cem im RS6-Simulator, Physik/Fakten zum Auto, Polizei-Verfolgung geht schief),
+  aber NIE eine Anleitung zu echten Straftaten, nichts verherrlichen, immer „Simulator“.
+- Grafik gern variieren: neue Hintergründe, Farben, Szenen, Kamerawinkel, eigene Zeichenfunktionen. Die Engine c5 ist nur
+  das Grundgerüst für Runden-Videos; für andere Formate eigene Szenen/Module bauen (gleiche Pipeline: Wortzeiten → frame(t) → seg4 → mix5).
+- Ton: Musik/Sounds dürfen NICHT übersteuern. mix5.sh normalisiert auf ca. -17 LUFS, Spitzen ca. -3 dBTP, Sounds leise (0.22).
+  Nach dem Mix prüfen: `ffmpeg -i out/<datei>.mp4 -af ebur128=peak=true -f null - 2>&1 | tail -12` → Integrated ≈ -17 LUFS, True peak ≤ -2 dBFS.
+  Wenn Sounds die Stimme übertönen: in sfx_events weniger/leisere Events.
+
 ## Ablauf eines Laufs
 1. Repo holen: `add_repo` (owner gurkantiktok48, repo ali-videos, access push), dann
    `git clone --depth 1 https://github.com/gurkantiktok48/ali-videos /home/claude/ali-videos`.
