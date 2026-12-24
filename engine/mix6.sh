@@ -1,0 +1,2 @@
+n=$1
+ffmpeg -y -loglevel error -i ${n}_vid.mp4 -i ${n}_voice.wav -i sfx_${n}.wav -i beat_${n}.wav -filter_complex "[1:a]volume=1.0,asplit=2[v][vk];[2:a]volume=0.22,acompressor=threshold=0.1:ratio=4:attack=5:release=120[s];[3:a]volume=0.16[b];[b][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[bd];[v][s][bd]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-16:TP=-2:LRA=11,alimiter=limit=0.7:level=0[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 44100 -shortest "$OUT/$2"
