@@ -67,8 +67,21 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
    python3 sfxW.py <mod> sfx_<mod>.wav
    N=$(python3 -c "import <mod> as m; print(int(m.VID_LEN*30)+1)")
    python3 seg4.py <mod> 0 $N
-   mkdir -p out && OUT=out bash mix5.sh <mod> <datei>.mp4
+   python3 beat.py beat_<mod>.wav $(python3 -c "import <mod> as m; print(m.VID_LEN)")
+   python3 cover.py <mod> cover_<mod>.jpg <sek_spannender_moment> "ZEILE1|ZEILE2|ZEILE3" 90 "STEMPEL"
+   ffmpeg -y -loglevel error -framerate 30 -i cover_<mod>.jpg -vf "format=yuv420p,loop=-1:1,trim=duration=0.1" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -r 30 cov_clip.mp4
+   (mix5.sh einmal laufen lassen erzeugt <mod>_vid.mp4; danach:)
+   printf "file cov_clip.mp4\nfile <mod>_vid.mp4\n" > cl.txt && ffmpeg -y -loglevel error -f concat -safe 0 -i cl.txt -c copy <mod>_vidc.mp4
+   mkdir -p out && OUT=out bash mix6c.sh <mod> <datei>.mp4
    ```
+   - Beat: `beat.py` baut einen eigenen, lizenzfreien Beat (keine fremden Songs verwenden – Urheberrecht!). Gern Tempo/Akkorde
+     pro Video variieren (bpm, bassn, chords im Skript). Der Beat wird unter der Stimme automatisch leiser (Sidechain).
+   - `mix6c.sh` = mix6.sh mit Cover-Vorspann (Stimme/Sounds um 100 ms verzögert). Erstellen mit:
+     `sed 's/${n}_vid.mp4/${n}_vidc.mp4/; s/\[1:a\]volume=1.0/[1:a]adelay=100,volume=1.0/; s/\[2:a\]volume=0.22/[2:a]adelay=100,volume=0.22/' mix6.sh > mix6c.sh`
+   - Cover: großer, kurzer Titel (max. 3–4 Zeilen), letzte Zeile gelb, Stempel mit der Kernzahl. Cover ansehen!
+     Cover nach `covers/` kopieren und als videoThumbnailUrl (raw-GitHub-URL) beim Einplanen mitgeben
+     (TikTok nimmt eigenes Cover nur bei Business-Konten; deshalb ist es zusätzlich das erste Bild im Video).
+   - Lautheit prüfen: Ziel ca. -17 LUFS, True Peak ≤ -2 dBFS.
    3 Standbilder aus `out/<datei>.mp4` ansehen.
 8. `cp out/<datei>.mp4 ../videos/`, nur Video + Modul + tsv committen (keine Zwischendateien), `git push origin HEAD`.
 9. Beste Zeit: `getBestTimeToPostByNetwork` (tiktok, heute). Höchsten Wert wählen, der mindestens 20 min in der Zukunft liegt.
