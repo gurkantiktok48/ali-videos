@@ -3,3 +3,10 @@ __pycache__/
 *.tmp.mp4
 engine/out/
 engine/*_[0-9]*_[0-9].mp4
+engine/*.mp3
+engine/*_vid.mp4
+engine/*_vidc.mp4
+engine/cov_clip.mp4
+engine/cover_*.jpg
+engine/*_list
+engine/cl.txt
