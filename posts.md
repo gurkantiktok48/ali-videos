@@ -5,8 +5,9 @@
 | 2026-12-24 | 20:30 | Ali vs Matratze v1 (vom Nutzer gelöscht, Test) | videos/ali_matratze.mp4 | 8F2KWdzuQUcUJZfeBdbE | 3:16 | -606041710271773564 |
 | 2026-12-24 | 20:40 | Ali vs Matratze v2 mit Beat + Cover (Kommentar Pedróś) | videos/ali_matratze_v2.mp4 | – | 3:16 | 3072775095490463895 |
 | 2026-12-25 | 18:00 | Ali mit Sommerreifen auf Schnee (Crash, 5 Tempi, Ali vs Cem Winterreifen) | videos/ali_sommerreifen.mp4 | 2i4cMh5IK18mDOwtqLAt | 3:21 | 8577589521175561694 |
+| 2026-12-26 | 18:00 | Ali rammt Cem im Autoscooter (Crash, 5/10/15/30 frontal/160 km/h, Castro-Studie, Colin-Furze-Scooter) | videos/ali_autoscooter.mp4 | Ddtzanub16ovsq1wGPoj | 3:26 | -3165130993371166391 |
 
 ## Schon gemacht (nicht wiederholen)
 Leipzig Hbf (Kommentar), Einkaufswagen-Crash, Bobby-Car-Crash, Aufzug-Crash, Achterbahn-Crash, Jetski-Crash,
 Tür vs Terlik (Kommentar Pedróś), Matratze (Kommentar Pedróś), Motorrad, Schlitten, Zug, Cem, Tornado, Insel,
-Begraben, Bär, Cola statt Wasser, Fleisch Teil 1+2, Sommerreifen auf Schnee (Auto-Vollbremsung vor Schneemann).
+Begraben, Bär, Cola statt Wasser, Fleisch Teil 1+2, Sommerreifen auf Schnee (Auto-Vollbremsung vor Schneemann), Autoscooter (Ali rammt Cem).

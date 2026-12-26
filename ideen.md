@@ -8,7 +8,6 @@
 
 ## Backlog (Crash-Format, 5 Stufen)
 - Ali springt vom Sprungturm: 1 m, 3 m, 5 m, 10 m, 20 m – ab wann wird der Bauchklatscher gefährlich?
-- Ali im Autoscooter gegen Cem: 5 Geschwindigkeiten
 - Ali rutscht auf Glatteis bei 5 Gehtempos (Winterthema)
 - Ali auf dem Trampolin mit 1, 2, 5, 10, 20 Leuten
 - Ali fährt Skateboard gegen eine Bordsteinkante
