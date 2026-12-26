@@ -50,6 +50,13 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
 - Für eigene Formate mit Pausen/Schnitten gilt dasselbe: nie nach Transkript-Zeiten schneiden, immer an einer echten Pause.
 
 ## Abwechslung (Wunsch des Nutzers)
+- Leitlinie: Das Profil heißt „InfoKI“ – jedes Video soll etwas Echtes erklären (Info + Spaß), nicht nur Gags.
+- Format „Ali & Cem bauen …“ (Idee des Nutzers): Die beiden bauen Schritt für Schritt ein Motorrad, Auto, Schiff, Flugzeug …
+  Grob gezeichnete Bauteile, die nacheinander zusammengesetzt werden (Explosionszeichnung → Teil fliegt an seinen Platz),
+  zu jedem Teil kurz die wichtigste Erklärung (was macht es, eine echte Zahl dazu, z. B. Zylinder, Hubraum, Kette, Bremse,
+  Getriebe; beim Schiff Rumpf, Auftrieb, Schraube, Ruder). Teile-Liste am Rand zum Abhaken, Fortschrittsbalken „BAU: 60 %“.
+  Am Ende Probefahrt im Simulator (mit kleinem Gag). Fakten recherchieren, keine echten Markenlogos zeichnen, keine
+  Anleitung für Gefährliches (z. B. Tuning über Zulassung hinaus).
 - Formate bewusst durchwechseln, nicht zweimal hintereinander dasselbe Format („mal so, mal so“). In `posts.md` steht in der
   Titelspalte das Format; vor der Ideenwahl nachsehen, was zuletzt lief.
 - Format „Ali kocht/backt“ (Idee des Nutzers): Ali (und Cem) backen/kochen etwas, z. B. Erdbeerkuchen. Ego-Perspektive
