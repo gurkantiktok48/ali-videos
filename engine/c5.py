@@ -197,6 +197,36 @@ def standing(c, x, y, s, who, acc=()):
     c.circ(x - L(.07), y - L(1.66), L(.025), INK); c.circ(x + L(.07), y - L(1.66), L(.025), INK)
     if "glasses" in acc: c.rect(x - L(.15), y - L(1.72), x + L(.15), y - L(1.62), (10, 10, 14), r=4)
 
+def _db_env(path):
+    import numpy as np, soundfile as sf
+    a, sr = sf.read(path)
+    if a.ndim > 1: a = a.mean(axis=1)
+    hop = int(sr * .01)
+    n = len(a) // hop
+    e = np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1))
+    return 20 * np.log10(e + 1e-9)
+
+def cut_after(Wd_, t_start, t_end, env=None):
+    """Cut point for the slow-mo gap after "Eins" - never inside the next word.
+    ElevenLabs word times are padded (a word "ends" when the next one starts), so with the voice wav
+    we look for the real pause in the audio: first run of >= 80 ms below -40 dB after "Eins",
+    and cut a bit after its start (max 0.1 s, at most 40 % into the pause)."""
+    nxt = [w[2] for w in Wd_.w if w[2] > t_end + 1e-3]
+    nx = nxt[0] if nxt else t_end + .5
+    if env is not None:
+        k0 = int((t_start + .12) / .01); k1 = min(len(env), int((nx + .4) / .01))
+        k = k0
+        while k < k1:
+            if env[k] < -40:
+                m = k
+                while m < k1 and env[m] < -40: m += 1
+                if m - k >= 8:
+                    L = (m - k) * .01
+                    return k * .01 + min(.1, L * .4)
+                k = m
+            k += 1
+    return min(t_end + .1, t_end + max(0.0, nx - t_end) * .5)
+
 # ---------------- build ----------------
 def build(G):
     """G = globals() of the video module. Required in G:
@@ -204,6 +234,10 @@ def build(G):
     approach(c,t,i,u), ego(c,t,i,prog), crash_view(c2,box,i,tau,who,t), intro_bg(c,t),
     SCENES, FACTS, MARKS, STATUS, EVENTS, CARDS, OUTRO_LINES, SIM_TEXT, BG, CAPS_FIX (optional)."""
     Wd_ = Words(G["WORDS"])
+    import os
+    _wav = G.get("VOICE_WAV", "raw_" + os.path.basename(G["WORDS"]).rsplit("_w.", 1)[0] + ".wav")
+    ENV = _db_env(_wav) if os.path.exists(_wav) else None
+    if ENV is None: print("WARNUNG: keine Stimme", _wav, "- Schnitt nach Transkript (ungenau). Erst raw_<mod>.wav erzeugen!")
     f = Wd_.find
     HOOK_END = f("Das ist Ali")
     END_START = f("Und deswegen fragt")
@@ -211,7 +245,7 @@ def build(G):
     AUDIO_LEN = Wd_.w[-1][3] + 1.2
     R, a = [], 0.0
     for i in range(5):
-        r0 = f("Runde", a); d = f("Drei", r0, exact=True); z = f("Zwei", d, exact=True); e = f("Eins", z, exact=True); ee = f("Eins", z, end=True, exact=True) + .1
+        r0 = f("Runde", a); d = f("Drei", r0, exact=True); z = f("Zwei", d, exact=True); e = f("Eins", z, exact=True); ee = cut_after(Wd_, e, f("Eins", z, end=True, exact=True), ENV)
         R.append((r0, d, z, e, ee)); a = ee
     VID_LEN = AUDIO_LEN + 5 * GAP
     # resolve anchors

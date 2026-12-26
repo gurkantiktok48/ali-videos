@@ -32,7 +32,32 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
 - Exakt „Drei. Zwei. Eins.“ in jeder Runde, und die Wörter „Das ist Ali“, „Runde“, „Zum Glück“, „Und deswegen fragt“
   müssen vorkommen (die Engine sucht sie).
 
+## Schnitt vor der Zeitlupe (Fix vom 26.12., Wunsch des Nutzers)
+- Problem bis 26.12.: Nach „Eins.“ wurde die Stimme 0,1 s nach dem *Transkript*-Ende geschnitten. ElevenLabs-Wortzeiten sind
+  gepolstert (das Wortende liegt fast am Start des nächsten Worts), deshalb lag der Schnitt IM nächsten Wort
+  („Da…“ – Knall – „…s passiert“).
+- Jetzt: `c5.py` sucht den Schnitt in der echten Stimme (`raw_<mod>.wav`, Pause ≥ 80 ms unter −40 dB nach „Eins“),
+  `vprep.py` blendet 25 ms aus/ein. DESHALB: `raw_<mod>.wav` IMMER zuerst erzeugen (ffmpeg-Zeile in Schritt 7),
+  BEVOR `msheet.py`/`vprep.py`/`seg4.py` laufen. Fehlt die Datei, druckt c5 „WARNUNG: keine Stimme“ → dann nicht rendern.
+- Kontrolle nach vprep (muss für jede Runde unter ca. −45 dB liegen):
+  ```
+  python3 -c "
+  import numpy as np, soundfile as sf, <mod> as m
+  b,sr=sf.read('<mod>_voice.wav'); r=lambda a,c: 20*np.log10(np.sqrt(np.mean(b[int(a*sr):int(c*sr)]**2))+1e-9)
+  [print(i+1, round(r(x[4]+m.GAP*i-.05, x[4]+m.GAP*i),1), round(r(x[4]+m.GAP*(i+1), x[4]+m.GAP*(i+1)+.05),1)) for i,x in enumerate(m.R)]"
+  ```
+- Im Skript „Drei. Zwei. Eins.“ ans Zeilenende setzen und danach einen Zeilenumbruch, damit die Stimme dort kurz absetzt.
+- Für eigene Formate mit Pausen/Schnitten gilt dasselbe: nie nach Transkript-Zeiten schneiden, immer an einer echten Pause.
+
 ## Abwechslung (Wunsch des Nutzers)
+- Formate bewusst durchwechseln, nicht zweimal hintereinander dasselbe Format („mal so, mal so“). In `posts.md` steht in der
+  Titelspalte das Format; vor der Ideenwahl nachsehen, was zuletzt lief.
+- Format „Ali kocht/backt“ (Idee des Nutzers): Ali (und Cem) backen/kochen etwas, z. B. Erdbeerkuchen. Ego-Perspektive
+  (Blick von oben auf Arbeitsplatte, Alis Hände arbeiten), LINKS eine Spalte „DU BRAUCHST“ mit allen Zutaten/Mengen
+  (abhaken, sobald benutzt), RECHTS die Rezeptschritte (aktueller Schritt hervorgehoben, erledigte abgehakt).
+  Rezept echt recherchieren (Mengen, Backzeit, Temperatur), lustige Pannen erlaubt (Cem nascht Erdbeeren), aber das Rezept
+  muss am Ende stimmen. Spalten innerhalb der Safe-Zone (x 110–860) halten: z. B. links 110–330, Mitte Szene, rechts 640–860,
+  oder Spalten oben und Szene unten bis y 1530. Eigenes Modul bauen (Wortzeiten → frame(t) → seg4 → mix), nicht c5.
 - NICHT nur Crash-Videos. Mischen: „Was passiert, wenn …“-Videos, Erklärvideos, aktuelle virale Gags und Trends.
 - Vor jeder Idee kurz recherchieren, was in Deutschland auf TikTok gerade angesagt ist (WebSearch: aktuelle TikTok-Trends,
   virale Memes, News-Themen). Beispiel vom Nutzer: „Bankraub mit RS6“-Videos sind gerade beliebt. Solche Trends als

@@ -6,6 +6,10 @@
 ## Offen, wartet auf Abstimmung
 - „Ali & das Fleisch“ Teil 3: KOCHEN oder BESTELLEN – nur machen, wenn der Nutzer das Ergebnis genannt hat.
 
+## Andere Formate (abwechselnd einsetzen)
+- NÄCHSTES VIDEO (Wunsch des Nutzers): „Ali & Cem backen Erdbeerkuchen“ – Ego-Perspektive, links Zutaten, rechts Rezeptschritte.
+- Weitere Koch-/Back-Videos danach (z. B. Döner selber machen, Pfannkuchen, Weihnachtsplätzchen, Silvester-Berliner).
+
 ## Backlog (Crash-Format, 5 Stufen)
 - Ali springt vom Sprungturm: 1 m, 3 m, 5 m, 10 m, 20 m – ab wann wird der Bauchklatscher gefährlich?
 - Ali rutscht auf Glatteis bei 5 Gehtempos (Winterthema)
