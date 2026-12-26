@@ -51,6 +51,11 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
 
 ## Abwechslung (Wunsch des Nutzers)
 - Leitlinie: Das Profil heißt „InfoKI“ – jedes Video soll etwas Echtes erklären (Info + Spaß), nicht nur Gags.
+- Format „Was wäre, wenn …“ / Duschgedanken (Kern des Kanals laut Nutzer): Ali & Cem erleben ein Gedankenexperiment live,
+  z. B. die Sonne erlischt, der Mond kracht auf die Erde, ein Meteorit schlägt ein. Ablauf als Zeitleiste
+  („NACH 8 MINUTEN …“, „NACH 1 WOCHE …“) mit echten, recherchierten Zahlen; wo es Schätzungen sind, „≈“ und „laut Forschern“.
+  Große Szenen (Weltall, Erde von oben, Himmel aus Alis Sicht), am Ende „Zum Glück nur der Simulator“. Kreativ sein, eigene
+  Ideen entwickeln; Backlog in ideen.md nutzen und erweitern.
 - Format „Ali & Cem bauen …“ (Idee des Nutzers): Die beiden bauen Schritt für Schritt ein Motorrad, Auto, Schiff, Flugzeug …
   Grob gezeichnete Bauteile, die nacheinander zusammengesetzt werden (Explosionszeichnung → Teil fliegt an seinen Platz),
   zu jedem Teil kurz die wichtigste Erklärung (was macht es, eine echte Zahl dazu, z. B. Zylinder, Hubraum, Kette, Bremse,

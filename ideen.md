@@ -6,6 +6,23 @@
 ## Offen, wartet auf Abstimmung
 - „Ali & das Fleisch“ Teil 3: KOCHEN oder BESTELLEN – nur machen, wenn der Nutzer das Ergebnis genannt hat.
 
+## Was wäre, wenn … / Duschgedanken (Kern des Kanals)
+- Die Sonne erlischt plötzlich (8 min 20 s merken wir nichts, dann Kälte …)
+- Der Mond stürzt auf die Erde (Roche-Grenze, Ringe, Fluten)
+- Ein Meteorit wie beim Dinosaurier-Aussterben trifft Deutschland
+- Die Erde hört auf, sich zu drehen
+- Ali gräbt ein Loch quer durch die Erde und springt rein
+- Alle Menschen springen gleichzeitig
+- Was, wenn es kein Internet mehr gäbe – für eine Woche
+- Ali trinkt ein Glas Wasser aus dem Weltall / steht ohne Anzug im Weltall
+- Was, wenn die Erde doppelt so groß wäre / der Mond doppelt so nah
+- Ali fällt in ein Schwarzes Loch
+- Was, wenn alle Insekten verschwinden
+- Ali schläft 1 Woche nicht / isst 1 Monat nur Döner (vorsichtig, nichts zum Nachmachen)
+- Was, wenn Ali so schnell wie das Licht fliegt
+- Ein Tag auf dem Mars / Venus / Jupiter mit Ali und Cem
+- Was, wenn Deutschland eine Insel wäre / der Meeresspiegel 70 m steigt (alles Eis schmilzt)
+
 ## Andere Formate (abwechselnd einsetzen)
 - NÄCHSTES VIDEO (Wunsch des Nutzers): „Ali & Cem backen Erdbeerkuchen“ – Ego-Perspektive, links Zutaten, rechts Rezeptschritte.
 - „Ali & Cem bauen ein Motorrad“ (Motorrad lief bisher am besten!), danach Auto, Schiff, Flugzeug, U-Boot, Rakete.
