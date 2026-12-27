@@ -50,6 +50,12 @@ Nachricht, sobald ein Video gepostet ist: welches Video, wann, wie lang, Caption
 - Für eigene Formate mit Pausen/Schnitten gilt dasselbe: nie nach Transkript-Zeiten schneiden, immer an einer echten Pause.
 
 ## Abwechslung (Wunsch des Nutzers)
+- Rotation im Mix: Rezept/Backen → Unfall/Crash → Physik/„Was wäre, wenn“ → „Ali & Cem bauen …“ → wieder von vorn
+  (Kommentarwünsche gehen vor). Das zuletzt gelaufene Format steht in posts.md.
+- JEDER Lauf: aktuelle und sich anbahnende TikTok-Trends recherchieren (WebSearch, extended: TikTok Trends Deutschland
+  diese Woche, virale Sounds/Memes/Formate, News-Themen). Passt ein Trend, ihn übernehmen (als harmlose Ali-&-Cem-Version)
+  und in der „Eingeplant“-Nachricht an den Nutzer eine Zeile „Trend: <welcher Trend und wie umgesetzt>“ schreiben.
+  Wenn kein Trend passt, kurz sagen, welche Trends gerade laufen.
 - Leitlinie: Das Profil heißt „InfoKI“ – jedes Video soll etwas Echtes erklären (Info + Spaß), nicht nur Gags.
 - Format „Was wäre, wenn …“ / Duschgedanken (Kern des Kanals laut Nutzer): Ali & Cem erleben ein Gedankenexperiment live,
   z. B. die Sonne erlischt, der Mond kracht auf die Erde, ein Meteorit schlägt ein. Ablauf als Zeitleiste
