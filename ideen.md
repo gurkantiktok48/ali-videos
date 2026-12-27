@@ -24,7 +24,7 @@
 - Was, wenn Deutschland eine Insel wäre / der Meeresspiegel 70 m steigt (alles Eis schmilzt)
 
 ## Andere Formate (abwechselnd einsetzen)
-- NÄCHSTES VIDEO (Wunsch des Nutzers): „Ali & Cem backen Erdbeerkuchen“ – Ego-Perspektive, links Zutaten, rechts Rezeptschritte.
+- ERLEDIGT 27.12.: „Ali & Cem backen Erdbeerkuchen“ (Modul engine/kuchen.py = Vorlage für weitere Back-Videos).
 - „Ali & Cem bauen ein Motorrad“ (Motorrad lief bisher am besten!), danach Auto, Schiff, Flugzeug, U-Boot, Rakete.
 - Weitere Koch-/Back-Videos danach (z. B. Döner selber machen, Pfannkuchen, Weihnachtsplätzchen, Silvester-Berliner).
 
