@@ -32,6 +32,7 @@
 - Ali springt vom Sprungturm: 1 m, 3 m, 5 m, 10 m, 20 m – ab wann wird der Bauchklatscher gefährlich?
 - Ali rutscht auf Glatteis bei 5 Gehtempos (Winterthema)
 - Ali auf dem Trampolin mit 1, 2, 5, 10, 20 Leuten
+- ERLEDIGT 29.12.: Gokart in den Reifenstapel (Modul engine/kart.py). Nächstes Format laut Rotation: „Was wäre, wenn …“
 - Ali fährt Skateboard gegen eine Bordsteinkante
 - Ali rennt auf der Rolltreppe in die falsche Richtung
 - Schneeballschlacht: wie schnell darf ein Schneeball fliegen?
