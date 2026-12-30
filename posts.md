@@ -8,8 +8,9 @@
 | 2026-12-26 | 18:00 | Ali rammt Cem im Autoscooter (Crash, 5/10/15/30 frontal/160 km/h, Castro-Studie, Colin-Furze-Scooter) | videos/ali_autoscooter.mp4 | Ddtzanub16ovsq1wGPoj | 3:26 | -3165130993371166391 |
 | 2026-12-27 | 18:00 | Ali & Cem backen Erdbeerkuchen (Format: Backen, Ego-Sicht, Zutaten links/Rezept rechts, Wintererdbeeren-Fakt) | videos/ali_erdbeerkuchen.mp4 | 2Zy8Z3g6o3cpxGEXhC43 | 2:51 | 8599965409598786013 |
 | 2026-12-29 | 18:00 | Ali crasht mit dem Gokart in den Reifenstapel (Crash, 20/40/60/120/250 km/h, Cem Streckenposten, AUS-Crashtests, NL-Klinikstudie, Superkart) | videos/ali_gokart.mp4 | 8vNSttnefBPJVLYR8frN | 3:13 | -145170560537833956 |
+| 2026-12-30 | 18:00 | Ali & Cem feiern Silvester 8× (Format: Was wäre, wenn – Zeitzonen-Jagd Kiritimati→Baker Island, Weltkarte mit Mitternachtslinie, Samoa 30.12.2011, Flug AKL→HNL 2018) | videos/ali_silvester.mp4 | 96fSwecWXDvIL4CEPmBy | 3:23 | -1715732684281919176 |
 
 ## Schon gemacht (nicht wiederholen)
 Leipzig Hbf (Kommentar), Einkaufswagen-Crash, Bobby-Car-Crash, Aufzug-Crash, Achterbahn-Crash, Jetski-Crash,
 Tür vs Terlik (Kommentar Pedróś), Matratze (Kommentar Pedróś), Motorrad, Schlitten, Zug, Cem, Tornado, Insel,
-Begraben, Bär, Cola statt Wasser, Fleisch Teil 1+2, Sommerreifen auf Schnee (Auto-Vollbremsung vor Schneemann), Autoscooter (Ali rammt Cem), Erdbeerkuchen backen, Gokart in den Reifenstapel.
+Begraben, Bär, Cola statt Wasser, Fleisch Teil 1+2, Sommerreifen auf Schnee (Auto-Vollbremsung vor Schneemann), Autoscooter (Ali rammt Cem), Erdbeerkuchen backen, Gokart in den Reifenstapel, Silvester 8× (Zeitzonen).

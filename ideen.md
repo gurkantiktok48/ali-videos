@@ -7,6 +7,7 @@
 - „Ali & das Fleisch“ Teil 3: KOCHEN oder BESTELLEN – nur machen, wenn der Nutzer das Ergebnis genannt hat.
 
 ## Was wäre, wenn … / Duschgedanken (Kern des Kanals)
+- ERLEDIGT 30.12.: Silvester 8× feiern / Zeitzonen-Jagd (Modul engine/silv.py, Weltkarte welt_land.json = Vorlage für Karten-Videos). Nächstes Format laut Rotation: „Ali & Cem bauen …“
 - Die Sonne erlischt plötzlich (8 min 20 s merken wir nichts, dann Kälte …)
 - Der Mond stürzt auf die Erde (Roche-Grenze, Ringe, Fluten)
 - Ein Meteorit wie beim Dinosaurier-Aussterben trifft Deutschland
