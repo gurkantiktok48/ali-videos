@@ -26,7 +26,8 @@
 
 ## Andere Formate (abwechselnd einsetzen)
 - ERLEDIGT 27.12.: „Ali & Cem backen Erdbeerkuchen“ (Modul engine/kuchen.py = Vorlage für weitere Back-Videos).
-- „Ali & Cem bauen ein Motorrad“ (Motorrad lief bisher am besten!), danach Auto, Schiff, Flugzeug, U-Boot, Rakete.
+- ERLEDIGT 01.01.: „Ali & Cem bauen ein Motorrad“ (Modul engine/moto.py = Vorlage für Bau-Videos). Nächstes Format laut Rotation: Rezept/Backen.
+- Als Nächstes bauen (laut Outro angekündigt: Auto), dann Schiff, Flugzeug, U-Boot, Rakete.
 - Weitere Koch-/Back-Videos danach (z. B. Döner selber machen, Pfannkuchen, Weihnachtsplätzchen, Silvester-Berliner).
 
 ## Backlog (Crash-Format, 5 Stufen)
