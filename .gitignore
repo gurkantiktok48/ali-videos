@@ -10,3 +10,6 @@ engine/cov_clip.mp4
 engine/cover_*.jpg
 engine/*_list
 engine/cl.txt
+engine/sheet*.png
+engine/st_*.png
+engine/stills.png
